@@ -215,12 +215,19 @@
     },
     "_years": {
       "br": 2026,
-      "us": 2025
+      "us": 2025,
+      "me": 2025
     },
     "us": {
       "year": 2025,
       "sources": {
         "us": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/cities/totals/sub-est2025.csv"
+      }
+    },
+    "me": {
+      "year": 2025,
+      "sources": {
+        "me": "https://www.cbs.gov.il/he/publications/doclib/2019/ishuvim/bycode2025.xlsx"
       }
     }
   }
